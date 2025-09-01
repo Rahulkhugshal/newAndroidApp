@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "1056798393076",
+    "project_id": "newandroidapp-20c09",
+    "storage_bucket": "newandroidapp-20c09.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1056798393076:android:fec1891be57c6a380214a1",
+        "android_client_info": {
+          "package_name": "com.rahul.instagramapp"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1056798393076-b6jgtm749nrv36ignqcf52f0udc896q6.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.rahul.instagramapp",
+            "certificate_hash": "a746c38049039e91987856f4e8e53e576e9ef7b4"
+          }
+        },
+        {
+          "client_id": "1056798393076-jq4iebfhtm339vs4ajkq4sf5kh97um2l.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCjRX1X4uqUJxWEJH5fltc2VeOYijB1-Pg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1056798393076-jq4iebfhtm339vs4ajkq4sf5kh97um2l.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
